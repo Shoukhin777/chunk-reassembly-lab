@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0",
+  "name": "chunk-reassembly-lab",
+  "title": "Chunk Reassembly Lab",
+  "summary": "Experiment with verified, out-of-order chunk reassembly using declared sizes and SHA-256 digests.",
+  "collection": "UnlimitedBD Labs",
+  "attribution": "Created and owned by Shoukhin.",
+  "license": "MIT",
+  "language": "Python",
+  "runtime": "Python 3.10+",
+  "dependencies": "Python standard library",
+  "interface": {
+    "kind": "library",
+    "example": "from tool import build_manifest, Receiver",
+    "inputs": "Trusted chunk manifest and bounded byte chunks",
+    "outputs": "Verified reassembled bytes or rejection",
+    "documentation": "README.md",
+    "limitations": "In-memory lab only; no network transport, encryption or authentication."
+  },
+  "source_files": [
+    "tool.py"
+  ],
+  "test_files": [
+    "test_tool.py"
+  ],
+  "test_command": "python -m unittest -v",
+  "topics": [
+    "chunking",
+    "file-transfer",
+    "integrity",
+    "networking",
+    "python",
+    "unlimitedbd-labs",
+    "open-source",
+    "automation",
+    "python-library"
+  ],
+  "hashtags": [
+    "#Chunking",
+    "#FileTransfer",
+    "#Integrity",
+    "#Networking",
+    "#Python",
+    "#UnlimitedbdLabs",
+    "#OpenSource",
+    "#Automation",
+    "#PythonLibrary"
+  ],
+  "discovery_text": "Experiment with verified, out-of-order chunk reassembly using declared sizes and SHA-256 digests. Inputs: Trusted chunk manifest and bounded byte chunks. Outputs: Verified reassembled bytes or rejection. Limits: In-memory lab only; no network transport, encryption or authentication.",
+  "docs": {
+    "readme": "README.md",
+    "llms": "llms.txt"
+  },
+  "metadata_format": "UnlimitedBD Labs custom discovery metadata; not an execution authorization or a standardized tool schema"
+}

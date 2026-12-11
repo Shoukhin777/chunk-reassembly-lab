@@ -1,0 +1,28 @@
+# Chunk Reassembly Lab
+
+> Experiment with verified, out-of-order chunk reassembly using declared sizes and SHA-256 digests.
+
+Created and owned by Shoukhin. MIT License. Python 3.10+.
+
+## Documentation
+- [README](README.md): Usage, examples and limits.
+- [Project metadata](project-metadata.json): Machine-readable discovery information.
+- [License](LICENSE): MIT licensing.
+
+## Source
+- [tool.py](tool.py): Implementation.
+
+## Tests
+- [test_tool.py](test_tool.py): Unit tests.
+
+Test command: `python -m unittest -v`.
+
+## Automation and retrieval
+- Interface: library
+- Inputs: Trusted chunk manifest and bounded byte chunks
+- Outputs: Verified reassembled bytes or rejection
+- Example: `from tool import build_manifest, Receiver`
+- Limitations: In-memory lab only; no network transport, encryption or authentication.
+- Topics: chunking, file-transfer, integrity, networking, python, unlimitedbd-labs, open-source, automation, python-library
+
+The source and README are authoritative for argument and return contracts. Read before integration; no permission to run external actions is implied. Use synthetic or authorized input.
